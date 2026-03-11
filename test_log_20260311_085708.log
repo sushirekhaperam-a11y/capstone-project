@@ -1,0 +1,60 @@
+2026-03-11 08:57:08,258 - INFO - xdist worker is: gw0
+2026-03-11 08:57:08,259 - INFO - ====== WebDriver manager ======
+2026-03-11 08:57:08,259 - INFO - xdist worker is: gw2
+2026-03-11 08:57:08,260 - INFO - ====== WebDriver manager ======
+2026-03-11 08:57:08,260 - INFO - xdist worker is: gw1
+2026-03-11 08:57:08,260 - INFO - ====== WebDriver manager ======
+2026-03-11 08:57:10,788 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:10,924 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:11,025 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:12,065 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:12,108 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:12,122 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:13,529 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:13,572 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:13,782 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:15,915 - INFO - WebDriver version 145.0.7632.117 selected
+2026-03-11 08:57:15,916 - INFO - WebDriver version 145.0.7632.117 selected
+2026-03-11 08:57:15,924 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-03-11 08:57:15,925 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-03-11 08:57:15,925 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-03-11 08:57:15,925 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-03-11 08:57:16,011 - INFO - WebDriver version 145.0.7632.117 selected
+2026-03-11 08:57:16,018 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-03-11 08:57:16,018 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-03-11 08:57:16,812 - INFO - Driver downloading response is 200
+2026-03-11 08:57:16,815 - INFO - Driver downloading response is 200
+2026-03-11 08:57:16,821 - INFO - Driver downloading response is 200
+2026-03-11 08:57:19,776 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:19,829 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:20,400 - INFO - Driver has been saved in cache [C:\Users\Sushi\.wdm\gw1\drivers\chromedriver\win64\145.0.7632.117]
+2026-03-11 08:57:20,465 - INFO - Driver has been saved in cache [C:\Users\Sushi\.wdm\gw0\drivers\chromedriver\win64\145.0.7632.117]
+2026-03-11 08:57:20,852 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-11 08:57:21,411 - INFO - Driver has been saved in cache [C:\Users\Sushi\.wdm\gw2\drivers\chromedriver\win64\145.0.7632.117]
+2026-03-11 08:57:27,134 - INFO - Enter the flight details
+2026-03-11 08:57:27,266 - INFO - Enter the flight details
+2026-03-11 08:57:28,041 - INFO - Enter the flight details
+2026-03-11 08:57:46,586 - INFO - Booking the ticket
+2026-03-11 08:57:46,586 - INFO - Apply the filters
+2026-03-11 08:57:47,438 - INFO - Booking the ticket
+2026-03-11 08:57:47,438 - INFO - Apply the filters
+2026-03-11 08:57:47,683 - INFO - Booking the ticket
+2026-03-11 08:57:47,683 - INFO - Apply the filters
+2026-03-11 08:57:53,172 - INFO - Sort the duration of the flight
+2026-03-11 08:57:54,466 - INFO - Sort the duration of the flight
+2026-03-11 08:57:54,889 - INFO - Sort the duration of the flight
+2026-03-11 08:57:58,449 - INFO - enter the first or lead passenger  details
+2026-03-11 08:57:59,166 - INFO - enter the first or lead passenger  details
+2026-03-11 08:58:00,183 - INFO - enter the first or lead passenger  details
+2026-03-11 08:58:23,131 - INFO - enter the second passenger details
+2026-03-11 08:58:25,559 - INFO - enter the second passenger details
+2026-03-11 08:58:25,740 - INFO - enter the second passenger details
+2026-03-11 08:58:40,045 - INFO - Click on the payment type
+2026-03-11 08:58:42,870 - INFO - Click on the payment type
+2026-03-11 08:58:42,991 - INFO - Click on the payment type
+2026-03-11 08:58:46,666 - INFO - Download the reciept of the flight
+2026-03-11 08:58:49,961 - INFO - Download the reciept of the flight
+2026-03-11 08:58:50,341 - INFO - Download the reciept of the flight
+2026-03-11 08:59:02,748 - INFO - Click on the payment button
+2026-03-11 08:59:03,160 - INFO - Click on the payment button
+2026-03-11 08:59:03,248 - INFO - Click on the payment button
